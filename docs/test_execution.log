@@ -1,0 +1,36 @@
+test_archive_roundtrip (test_schedule.IntegrationTests.test_archive_roundtrip) ... ok
+test_ui_clarification_blocks_solve (test_schedule.IntegrationTests.test_ui_clarification_blocks_solve) ... 2026-12-30 21:07:59.046 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_ui_revision_and_archival (test_schedule.IntegrationTests.test_ui_revision_and_archival) ... 2026-12-30 21:08:01.171 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_labeled_cases (test_schedule.LanguageTests.test_labeled_cases) ... ok
+test_mock_gemini_bad_schema (test_schedule.LanguageTests.test_mock_gemini_bad_schema) ... ok
+test_mock_gemini_invalid_json (test_schedule.LanguageTests.test_mock_gemini_invalid_json) ... ok
+test_mock_gemini_provider_error (test_schedule.LanguageTests.test_mock_gemini_provider_error) ... ok
+test_mock_gemini_success (test_schedule.LanguageTests.test_mock_gemini_success) ... ok
+test_no_credentials_no_call (test_schedule.LanguageTests.test_no_credentials_no_call) ... ok
+test_schema_rejects_conflicts (test_schedule.LanguageTests.test_schema_rejects_conflicts) ... ok
+test_schema_rejects_duplicate_days (test_schedule.LanguageTests.test_schema_rejects_duplicate_days) ... ok
+test_schema_rejects_extra_fields (test_schedule.LanguageTests.test_schema_rejects_extra_fields) ... ok
+test_schema_rejects_partial_ambiguity (test_schedule.LanguageTests.test_schema_rejects_partial_ambiguity) ... ok
+test_schema_rejects_types_and_bounds (test_schedule.LanguageTests.test_schema_rejects_types_and_bounds) ... ok
+test_schema_rejects_unknown_kind (test_schedule.LanguageTests.test_schema_rejects_unknown_kind) ... ok
+test_day_specific_demand (test_schedule.OptimizationTests.test_day_specific_demand) ... ok
+test_fairness_tradeoff (test_schedule.OptimizationTests.test_fairness_tradeoff) ... ok
+test_generator_reproducibility (test_schedule.OptimizationTests.test_generator_reproducibility) ... ok
+test_greedy_partial_never_claims_feasible (test_schedule.OptimizationTests.test_greedy_partial_never_claims_feasible) ... ok
+test_independent_audit_detects_tampering (test_schedule.OptimizationTests.test_independent_audit_detects_tampering) ... ok
+test_infeasible_pin (test_schedule.OptimizationTests.test_infeasible_pin) ... ok
+test_infeasible_skill_shortage (test_schedule.OptimizationTests.test_infeasible_skill_shortage) ... ok
+test_infeasible_weekly_capacity (test_schedule.OptimizationTests.test_infeasible_weekly_capacity) ... ok
+test_invalid_inputs (test_schedule.OptimizationTests.test_invalid_inputs) ... ok
+test_optimal_normal (test_schedule.OptimizationTests.test_optimal_normal) ... ok
+test_pin (test_schedule.OptimizationTests.test_pin) ... ok
+test_pin_double_shift (test_schedule.OptimizationTests.test_pin_double_shift) ... ok
+test_timeout_unknown (test_schedule.OptimizationTests.test_timeout_unknown) ... ok
+test_zero_demand (test_schedule.OptimizationTests.test_zero_demand) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 18.259s
+
+OK

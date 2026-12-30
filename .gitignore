@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+runs.sqlite*
+.env
+*.pyc
+.coverage
+.pytest_cache/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env.*
+!.env.example
